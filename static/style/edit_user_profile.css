@@ -1,0 +1,333 @@
+
+body {
+    margin: 0;
+    background-color: #7a9e9f;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.login{
+    overflow: hidden;
+    width: 100vw;
+    height: 120vh;
+    --color: rgba(114, 114, 114, 0.3);
+    background-color: #191a1a;
+    background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
+        linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
+    background-size: 55px 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.input-group links {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: right;
+   
+    width: calc(50% - 20px); 
+    margin-left: 20px; 
+}
+
+.input-group input {
+    margin-bottom: 10px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+    transition: all 1s ease;
+}
+  
+.form .form_front {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    background-color: #4f6367;
+    padding: 65px 45px;
+    border-radius: 15px;
+    box-shadow: inset 2px 2px 10px rgba(0,0,0,1),
+    inset -1px -1px 5px rgba(255, 255, 255, 0.6);
+}
+  
+.form_details {
+    font-size: 25px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.parent{
+    gap: 20px;
+    flex-direction: row;
+
+
+    display: flex;
+}
+
+  
+.input {
+    width: 245px;
+    min-height: 45px;
+    font-size: 18px;
+    color: black;
+    outline: none;
+    transition: 0.35s;
+    padding: 0px 7px;
+    background-color: #eef5db;
+    border-radius: 6px;
+    border: 2px solid #212121;
+    box-shadow: 6px 6px 10px rgba(0,0,0,1),
+    1px 1px 10px rgba(255, 255, 255, 0.6);
+}
+.input:focus{
+    background-color: #f3bbb7;
+}
+  
+.input::placeholder {
+    color: #999;
+}
+  
+.input:focus.input::placeholder {
+    transition: 0.3s;
+    opacity: 0;
+}
+  
+.input:focus {
+    transform: scale(1.05);
+    box-shadow: 6px 6px 10px rgba(0,0,0,1),
+    1px 1px 10px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 10px rgba(0,0,0,1),
+    inset -1px -1px 5px rgba(255, 255, 255, 0.6);
+}
+  
+button {
+    padding: 12.5px 30px;
+    border: 0;
+    border-radius: 100px;
+    background-color: #fe5f55;
+    color: #ffffff;
+    font-weight: Bold;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    margin: 20px;
+}
+
+button:hover {
+    background-color: #B79D9B;
+    box-shadow: 0 0 20px #B0A6A7;
+    transform: scale(1.1);
+}
+
+button:active {
+    background-color: #3d94cf;
+    transition: all 0.25s;
+    -webkit-transition: all 0.25s;
+    box-shadow: none;
+    transform: scale(0.98);
+}
+
+
+  
+.form .switch {
+    font-size: 13px;
+    color: white;
+}
+  
+.form .switch .signup_tog {
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+.login1 h1{
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 40px;
+    font-weight: bolder;
+}
+.login1 p{
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 15px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.banner1, .banner2, .banner3, .banner4 {
+    position: absolute;
+    top: 100px;
+    opacity: 0;
+    animation: textup 12s linear infinite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.banner1 {
+    animation: upload 20s linear infinite;
+}
+
+.banner2 {
+    animation: wait 20s linear infinite;
+}
+
+.banner3 {
+    animation: earn 20s linear infinite;
+}
+
+.banner4 {
+    animation: collect 20s linear infinite;
+}
+
+.success-banner {
+    background-color: #4caf50; 
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.error-banner {
+    background-color: #f44336; 
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.back {
+    color: #fff; 
+    padding: 10px 20px;
+    border: none; 
+    cursor: pointer; 
+    position: absolute; 
+    top: 45px; 
+    left: 15px; 
+}
+
+.back a{
+    color: #fff;
+
+    text-decoration: none;
+}
+
+
+
+
+@keyframes upload {
+    0% {
+        opacity: 1;
+    }
+    20%{
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 0;
+    }
+    35%{
+        opacity: 0;
+    }
+    95%{
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes wait {
+    0% {
+        opacity: 0;
+    }
+    20%{
+        opacity: 0;
+    }
+    25%{
+        opacity: 1;
+    }
+    45%{
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes earn {
+    0% {
+        opacity: 0;
+    }
+    45%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    75% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes collect {
+    0% {
+        opacity: 0;
+    }
+    70%{
+        opacity: 0;
+    }
+    75%{
+        opacity: 1;
+    }
+    95% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 732px) {
+    .parent{
+        flex-direction: column;
+    }
+}
+
+
+.login1 img{
+    width: 400px;
+    height: auto;
+}

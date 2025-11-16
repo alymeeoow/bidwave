@@ -1,0 +1,539 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+
+
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.whole{
+    background-color: #7a9e9f;
+
+}
+.header{
+    background-color: #4f6367;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 25px white;
+}
+.header a {
+    color: white;
+    margin: 0 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+    transition: all 0.5s ease;
+}
+
+.header a:hover {
+    color: #fe5f55;
+    transition: all 0.5s ease;
+}
+.search{
+    display: flex;
+    justify-content: center;
+    height: 70px;
+    position: sticky;
+    top: -1px;
+    background-color: #b8d8d8;
+    z-index: 100;
+}
+.bidwave{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    font-size: 30px;
+}
+.search1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+}
+.search1 input{
+    width: 80%;
+    height: 60%;
+    border-radius: 20px;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bolder;
+    background-color: #eef5db;
+}
+.search1 input:focus{
+    background-color: #f3bbb7;
+}
+.bell{
+    width: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fa-bell{
+    font-size: 35px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.fa-bell:hover{
+    color:  #fe5f55;
+    transition: all 0.3s ease;
+}
+
+
+.fa-envelope{
+    font-size: 35px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.fa-envelope:hover{
+    color:  #fe5f55;
+    transition: all 0.3s ease;
+}
+.myaccount{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 15%;
+}
+.myaccount a{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.log-out{
+
+     
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 15%;
+}
+
+
+.log-out a {
+    color: blue;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.abutton button{
+    width: 70%;
+    height: 70%;
+    border-radius: 20px;
+    background-color: #eef5db;
+    font-size: larger;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.abutton button:hover{
+    background-color: #fe5f55;
+    transition: all 0.5s ease;
+    color: white;
+}
+.hot{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 750px;
+}
+.hot img{
+    position: absolute;
+    width: 65%;
+    height: auto;
+    z-index: 0;
+}
+.category h1{
+    font-size: 25px;
+    font-weight: bolder;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+.category{
+    display: flex;
+    justify-content: center;
+}
+
+.categoryContainer {
+    overflow-x: auto;
+    width: 100%;
+    height: 250px;
+}
+.categorySlide {
+    display: flex;
+    width: 3050px;
+    height: 95%;
+}
+.c1{
+    width: 300px;
+    border-radius: 40px;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.c1:hover{
+    background-color: #fe5f55;
+    transition: all 0.5s ease;
+    color: white;
+}
+.icon{
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.clothing{
+
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon img{
+    width: 100px;
+}
+.tags{
+    margin: 0;
+    padding: 0;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.tags h1{
+    margin: 0;
+    padding: 0;
+}
+.auction {
+    margin-bottom: 0px;
+    height: 130px;
+    display: flex;
+   
+    align-items: flex-end;
+}
+  
+.aucradio[type="radio"] {
+    display: none;
+}
+  
+.aucradio + label {
+    display: inline-block;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background-color: #b8d8d8;
+    font-size: 26px;
+}
+  
+.aucradio[type="radio"]:checked + label {
+    background-color: #4f6367;
+    color: white;
+    font-weight: bolder;
+}
+.items {
+    --color: rgba(114, 114, 114, 0.3);
+    background-color: #191a1a;
+    background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
+        linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
+    background-size: 55px 55px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.bids {
+    flex: 1 1 480px;
+    width: 6%;
+    max-width: 550px;
+    height: 500px;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+.bidtop{
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+}
+.bidpic{
+    width: 60%;
+    margin: 2%;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #7a9e9f;
+}
+.bidoption{
+    width: 40%;
+    height: 117%;
+    z-index: 1;
+    background-color: #7a9e9f;
+    border-bottom-left-radius: 20px;
+}
+.bidtime{
+    height: 21%;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bidcurrent{
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #b8d8d8;
+}
+.bidplace{
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #eef5db;
+}
+.bidinput{
+    height: 22.5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.inputnum{
+    width: 65%;
+    height: 50%;
+    font-size: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.inputnum:focus{
+    background-color: #eef5db;
+}
+.bidinput h3{
+    font-size: 30px;
+}
+.bidconfirm{
+    height: 22.5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.confirm{
+    width: 85%;
+    height: 85%;
+    background-color: #fe5f55;
+    border-radius: 20px;
+}
+.confirm:hover{
+    transition: all 0.5s ease;
+    width: 95%;
+    height: 95%;
+}
+.bidbot{
+    height: 30%;
+}
+.bidname{
+    height: 40%;
+    width: 57.5%;
+    margin-left: 2%;
+    background-color: #f3bbb7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.bidname h1{
+    font-size: 20px;
+    margin: 0;
+    text-align: center;
+    font-weight: bolder;
+}
+.biddes{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.first, .second, .third, .forth{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    animation: textup 12s linear infinite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#first {
+    animation: first 20s linear infinite;
+}
+
+#second {
+    animation: second 20s linear infinite;
+}
+
+#third {
+    animation: third 20s linear infinite;
+}
+
+#forth {
+    animation: forth 20s linear infinite;
+}
+
+
+.banner {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50; 
+    color: white; 
+    text-align: center;
+    z-index: 9999; 
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+
+.banner.fadeOut {
+    animation: fadeOut 2s ease-in-out forwards;
+}
+
+
+@keyframes first {
+    0% {
+        opacity: 1;
+    }
+    20%{
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 0;
+    }
+    35%{
+        opacity: 0;
+    }
+    95%{
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes second {
+    0% {
+        opacity: 0;
+    }
+    20%{
+        opacity: 0;
+    }
+    25%{
+        opacity: 1;
+    }
+    45%{
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes third {
+    0% {
+        opacity: 0;
+    }
+    45%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    75% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes forth {
+    0% {
+        opacity: 0;
+    }
+    70%{
+        opacity: 0;
+    }
+    75%{
+        opacity: 1;
+    }
+    95% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #eef5db;
+}
+::-webkit-scrollbar-thumb {
+    background: #4f6367;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #fe5f55;
+}

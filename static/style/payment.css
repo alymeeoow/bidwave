@@ -1,0 +1,229 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.whole{
+    background-color: white;
+}
+.shipping{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fe5f55;
+}
+.shipping h1{
+    margin: 0;
+    color: white;
+    pointer-events: none;
+}
+.con{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conadd{
+    width: 70vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+.part{
+    height: 50px;
+    display: flex;
+    gap: 10px;
+}
+.labels, .inputs{
+    width: 50%;
+}
+.labels{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.inputs{
+    display: flex;
+}
+.inputs input{
+    width: 100%;
+    font-size: 15px;
+}
+.inputs input:focus{
+    background-color: rgba(254, 96, 85, 0.2);
+}
+.inputs select:focus{
+    background-color: rgba(254, 96, 85, 0.2);
+}
+.inputs textarea:focus{
+    background-color: rgba(254, 96, 85, 0.2);
+}
+.inputs input:valid{
+    border: green solid 2px;
+}
+.inputs select:valid:not([hidden]){
+    border: green solid 2px;
+}
+.inputs textarea:valid{
+    border: green solid 2px;
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.inputs select{
+    width: 100%;
+    font-size: 15px;
+}
+.inputs textarea{
+    resize: vertical;
+    min-width: 100%;
+    max-height: 200%;
+    min-height: 100%;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+.method{
+    margin-top: 10vh;
+}
+.payment{
+    height: 150px;
+    width: 25vh;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: rgba(254, 96, 85, 0.308);
+    border: #fe5f55 solid 2px;
+}
+.log{
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: black solid 1px;
+}
+.log img{
+    height: 95%;
+    pointer-events: none;
+}
+.log h1{
+    font-size: 50px;
+    pointer-events: none;
+}
+.tag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30%;
+    background-color: rgba(254, 96, 85, 0.308);
+}
+.tag p{
+    margin: 0;
+    font-weight: bolder;
+    pointer-events: none;
+}
+.conmet{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 30px;
+}
+.conbtn{
+    margin-top: 10vh;
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.conbtn button{
+    height: 50px;
+    width: 200px;
+    cursor: pointer;
+    background-color: #fe5f55;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    margin: 10px;
+}
+success-banner {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 999;
+    display: none; 
+}
+
+
+@media screen and (max-width: 600px) {
+    .success-banner {
+        padding: 5px;
+    }
+}
+
+
+@media (max-width: 700px){
+    .conmet{
+        width: 25vh;
+        flex-direction: column;
+    }
+    .payment{
+        height: 150px;
+        cursor: pointer;
+        overflow: hidden;
+        border-radius: 20px;
+        background-color: rgba(254, 96, 85, 0.308);
+        border: #fe5f55 solid 2px;
+    }
+    .log{
+        height: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .log img{
+        height: 95%;
+    }
+    .log h1{
+        font-size: 50px;
+    }
+    .tag{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 30%;
+    }
+    .tag p{
+        margin: 0;
+        font-weight: bolder;
+    }
+
+
+    .conadd{
+        width: 35vh;
+        gap: 20px;
+    }
+    .part{
+        height: auto;
+        flex-direction: column;
+        gap: 0;
+    }
+    .labels, .inputs{
+        width: 100%;
+    }
+    .labels{
+        justify-content: flex-start;
+    }
+    .inputs{
+        height: 50px;
+    }
+    
+}

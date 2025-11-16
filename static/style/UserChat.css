@@ -1,0 +1,326 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.whole{
+    height: 100vh;
+    display: flex;
+    --color: rgba(114, 114, 114, 0.3);
+    background-color: #191a1a;
+    background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
+        linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
+    background-size: 55px 55px;
+    overflow: hidden;
+}
+.acc{
+    width: 20vw;
+    min-width: 200px;
+}
+.name{
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: #191a1a 0px 12px 5px -7px;
+    z-index: 10;
+    position: relative;
+}
+.name i{
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.name h1{
+    margin: 0;
+    font-size: 2.5vw;
+    text-align: center;
+    color: white;
+    pointer-events: none;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.accounts{
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    overflow-y: auto;
+    z-index: 1;
+}
+.conacc{
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+}
+.conper{
+    transition: all 0.3s ease;
+    position: relative;
+    height: 10vh;
+    aspect-ratio: 1/1;
+    background-color: rgba(254, 95, 85, 0.5);
+    margin-left: 1.5vh;
+    margin-right: 1.5vh;
+    border-radius: 1vh;
+    display: flex;
+    margin-top: 1.5vh;
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+}
+.pic{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pic img{
+    height: 80%;
+    border-radius: 50%;
+    margin-left: 1vh;
+    margin-right: 1vh;
+}
+.accname{
+    width: 65%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.accname p{
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.blur{
+    position: absolute;
+    backdrop-filter: blur(1px);
+    background: linear-gradient(to right, rgba(122, 158, 159, 0), rgba(122, 158, 159, .5));
+    filter: blur(2px);
+    right: -5px;
+    height: 100%;
+    width: 15%;
+}
+.chats{
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conchat{
+    width: 90%;
+    height: 85%;
+    background-color: rgba(255, 255, 255);
+    margin-top: 3vh;
+    border-radius: 2vh;
+    overflow-y: auto;
+}
+.coninput{
+    height: 15%;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.inp{
+    height: 40%;
+    width: 50%;
+    min-width: 200px;
+    display: flex;
+    align-items: flex-end;
+}
+.inp textarea{
+    resize: none;
+    min-width: 100%;
+    min-height: 100%;
+    height: 100%;
+    max-height: 400%;
+    font-size: 15px;
+    overflow-wrap: break-word;
+}
+.coninput i{
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.coninput i:hover{
+    color: #fe5f55;
+}
+.conmessage-user {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end; /* Align user messages to the right side */
+}
+
+.conmessage-user .pic-user {
+    order: 2; /* Reorder profile picture to appear on the right */
+}
+
+.conmessage-user .text-user {
+    order: 1; /* Reorder text content to appear on the left */
+}
+
+/* Style for admin's messages */
+.conmessage-admin {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start; /* Align admin messages to the left side */
+}
+
+.conmessage-admin .pic-admin {
+    order: 1; /* Reorder profile picture to appear on the left */
+}
+
+.conmessage-admin .text-admin {
+    order: 2; /* Reorder text content to appear on the right */
+}
+.pic-admin{
+    width: 8vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+.pic-admin img{
+    width: 5vh;
+    border-radius: 50%;
+}
+.text-admin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text-admin p{
+    overflow-wrap: break-word;
+    background-color: gray;
+    color: white;
+    padding: 1.5vh;
+    border-radius: 1vh;
+    max-width: 500px;
+    transition: all 0.3s ease;
+}
+
+
+
+
+.conmessage-user{
+    display: flex;
+    flex-direction: row;
+}
+.pic-user{
+    width: 8vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+.pic-user img{
+    width: 5vh;
+    border-radius: 50%;
+}
+.text-user{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text-user p{
+    overflow-wrap: break-word;
+    background-color: rgba(153, 153, 153, 0.7);
+    color: black;
+    padding: 1.5vh;
+    border-radius: 1vh;
+    max-width: 500px;
+    transition: all 0.3s ease;
+}
+
+
+
+
+::-webkit-scrollbar{
+    width: 5px;
+    height: 5px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #fe5f55;
+}
+
+
+
+
+
+@media (max-width: 1000px){
+    .conper{
+        width: auto;
+    }
+    .accname{
+        display: none;
+    }
+    .blur{
+        display: none;
+    }
+    .conacc{
+        align-items: center;
+    }
+    .acc{
+        min-width: 0px;
+    }
+    .text-admin p, .text-user p{
+        font-size: 13px;
+        max-width: 400px;
+        letter-spacing: 0.5px;
+    }
+    .inp textarea{
+        font-size: 13px;
+    }
+}
+@media (max-width: 800px){
+    .text-admin p, .text-user p{
+        font-size: 10px;
+        max-width: 300px;
+        letter-spacing: 0.8px;
+    }
+    .name h1{
+        display: none;
+    }
+}
+@media (max-width: 600px){
+    .pic img{
+        height: 95%;
+        margin: 0;
+    }
+    .conper{
+        height: 7vh;
+    }
+    .pic-admin, .pic-user{
+        width: 5vh;
+    }
+    .pic-admin img, .pic-user img{
+        width: 3vh;
+    }
+    .text-admin p, .text-user p{
+        font-size: 10px;
+        max-width: 200px;
+        letter-spacing: 0.8px;
+    }
+    .inp textarea{
+        font-size: 10px;
+    }
+}
+@media (max-width: 450px){
+    .text-admin p, .text-user p{
+        font-size: 10px;
+        max-width: 150px;
+        letter-spacing: 0.8px;
+    }
+    .inp textarea{
+        font-size: 10px;
+        letter-spacing: 0.8px;
+    }
+}
